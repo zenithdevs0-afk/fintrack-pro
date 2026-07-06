@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinTrack Pro - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- مكتبة Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <!-- صفحة الدخول -->
+    <div id="loginPage" class="auth-box">
+        <h2 style="color: #d4af37;">FinTrack Login</h2>
+        <input type="text" id="username" placeholder="Enter Username">
+        <input type="password" id="password" placeholder="Enter Password">
+        <button onclick="login()">Login</button>
+    </div>
+
+    <!-- صفحة الداشبورد (تظهر فقط بعد تسجيل الدخول) -->
+    <div id="dashboardPage" class="dashboard" style="display:none;">
+        <h1>Financial Dashboard</h1>
+
+        <!-- الرسم البياني -->
+        <div style="max-width: 300px; margin: auto; background: white; padding: 15px; border-radius: 10px;">
+            <canvas id="myChart"></canvas>
+        </div>
+
+        <!-- خانات إضافة العمليات -->
+        <div style="margin: 30px;">
+            <input type="text" id="desc" placeholder="Description (e.g. Salary or Rent)" style="padding: 10px; width: 200px;">
+            <input type="number" id="amount" placeholder="Amount (use - for expenses)" style="padding: 10px; width: 150px;">
+            <button onclick="addTransaction()" style="padding: 10px 20px;">Add Transaction</button>
+
+        </div>
+
+
+
+
+<!-- خانة الراتب -->
+<div style="margin: 20px;">
+    <input type="number" id="salaryInput" placeholder="Enter your Total Salary" style="padding: 10px; width: 200px;">
+    <button onclick="setSalary()" style="padding: 10px 20px;">Set Salary</button>
+</div>
+
+
+
+
+
+        <!-- الجدول -->
+        <table>
+            <thead>
+                <tr>
+                    <th>Description</th>
+                    <th>Amount</th>
+                </tr>
+            </thead>
+            <tbody id="transactionList">
+                <!-- ستتم إضافة البيانات هنا تلقائياً -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

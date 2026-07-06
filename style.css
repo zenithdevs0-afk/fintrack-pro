@@ -1,0 +1,10 @@
+
+body { font-family: 'Segoe UI', sans-serif; background: #0f172a; color: #fff; margin: 0; padding: 0; }
+.auth-box { background: #1e293b; padding: 40px; border-top: 5px solid #d4af37; border-radius: 15px; margin: 100px auto; width: 300px; text-align: center; }
+input { width: 90%; padding: 12px; margin: 15px 0; border: 1px solid #d4af37; background: #0f172a; color: white; border-radius: 5px; }
+button { background: #d4af37; border: none; padding: 12px 25px; cursor: pointer; font-weight: bold; border-radius: 5px; color: #0f172a; }
+.dashboard { padding: 40px; text-align: center; }
+table { width: 80%; margin: 30px auto; border-collapse: collapse; background: #1e293b; }
+th { background: #d4af37; color: #0f172a; padding: 15px; }
+td { border: 1px solid #334155; padding: 15px; }
+
